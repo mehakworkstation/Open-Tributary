@@ -36,7 +36,9 @@ References: [Resend send API](https://resend.com/docs/api-reference/emails/send-
 
 ## Deploy
 
-Run `vercel deploy --prod --scope adamperlis-projects`. Vercel configuration builds Astro and publishes `dist`. The site source and design review records are tracked in this repository.
+## Deploy
+
+Run `vercel deploy --prod --scope mehakworkstation`. Vercel configuration builds Astro and publishes `dist`. The site source and design review records are tracked in this repository.
 
 See BUILD-BRIEF.md for the proposed direction and REVIEW.md for verification evidence.
 
